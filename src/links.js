@@ -1,7 +1,7 @@
 // Redirect links
 const REDIRECTS = {
   'trocheniczego': {
-    url: 'https://trocheniczego.com/',
+    url: 'https://trocheniczego.mm.am/',
     description: 'zaisty i trochę niczego, my personal website'
   },
   'radio': {
@@ -9,7 +9,7 @@ const REDIRECTS = {
     description: 'Blade Runner Ambient Radio'
   },
   'archive': {
-    url: 'https://archiwum.trocheniczego.com/',
+    url: 'https://archiwum.na.am/',
     description: 'Blade Runner Archive'
   },
   'diablo': {
