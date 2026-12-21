@@ -39,6 +39,10 @@ const REDIRECTS = {
   'steam': {
     url:'https://steamcommunity.com/id/zaisty/',
     description:'My Steam profile'
+  },
+  'winamp': {
+    url:'https://getwacup.com/',
+    description:'WACUP (WinAmp Community Update Project)'
   }
 };
 
