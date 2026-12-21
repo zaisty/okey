@@ -6,7 +6,7 @@
 
 const CONFIG = {
   // Displayed in the browser tab and page header
-  title: "yhy",
+  title: "okey",
   // Subtitle shown next to the title in the header (set to null to hide)
   subtitle: "zaisty short links",
   // Emoji or icon string shown beside the title (set to null to hide)
@@ -21,11 +21,11 @@ const CONFIG = {
 
   // Your GitHub Pages repo name (the part after github.io/...)
   // e.g. for "myorg.github.io/jinx" this would be "jinx"
-  repoName: "yhy",
+  repoName: "okey",
 
   // Pico CSS accent colour — options: red, pink, fuchsia, purple, violet,
   // indigo, blue, azure, cyan, jade, green, lime, yellow, amber, orange, sand, grey, zinc, slate
-  accentColor: "cyan",
+  accentColor: "blue",
 
   // Analytics — GoatCounter site name (e.g. "jinx" for jinx.goatcounter.com)
   // Set to null to disable
