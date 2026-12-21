@@ -10,11 +10,11 @@ const CONFIG = {
   // Subtitle shown next to the title in the header (set to null to hide)
   subtitle: "zaisty short links",
   // Emoji or icon string shown beside the title (set to null to hide)
-  emoji: "🌌",
+  emoji: "🔗",
 
   // URL to your links.js file on GitHub (used for the "Edit links" button)
   // Set to null to hide the edit button
-  editUrl: "https://github.com/zaisty/yhy/edit/main/src/links.js",
+  editUrl: "https://github.com/zaisty/okey/edit/main/src/links.js",
 
   // Your custom domain (must match CNAME file). Set to null if using GitHub Pages URL only.
   customDomain: "null",
