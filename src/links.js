@@ -20,10 +20,6 @@ const REDIRECTS = {
     url: 'https://catbox.moe/',
     description: 'Permanent online storage up to 200MB'
   },
-  'k': {
-    url: 'https://mugo.lnk.to/DlaKAI',
-    description: 'Music album made for my first love K.'
-  },
   'games': {
     url: 'https://github.com/stars/zaisty/lists/powr%C3%B3t-do-gier',
     description: 'List of curated open source games'
