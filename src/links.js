@@ -39,6 +39,10 @@ const REDIRECTS = {
   'winamp': {
     url:'https://getwacup.com/',
     description:'WACUP (WinAmp Community Update Project)'
+  },
+  'bga': {
+    url:'https://boardgamearena.com/player?id=90304882',
+    description:'My profile on Board Game Arena (BGA)'
   }
 };
 
