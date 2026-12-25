@@ -40,10 +40,6 @@ const REDIRECTS = {
     url:'https://getwacup.com/',
     description:'WACUP (WinAmp Community Update Project)'
   },
-  'bga': {
-    url:'https://boardgamearena.com/player?id=90304882',
-    description:'My profile on Board Game Arena (BGA)'
-  },
   'sieczitnij': {
     url:'https://steamcommunity.com/groups/sieczitnij',
     description:'Grupa na Steam poświęcona grom Hack'n'Slash'
