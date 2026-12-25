@@ -47,7 +47,7 @@ const REDIRECTS = {
   'sieczitnij': {
     url:'https://steamcommunity.com/groups/sieczitnij',
     description:'Grupa na Steam poświęcona grom Hack'n'Slash'
-  },
+  }
 };
 
 // Template:
