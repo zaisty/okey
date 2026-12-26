@@ -29,7 +29,7 @@ const REDIRECTS = {
     description: 'Radios from the 4 corners of the globe – recommended by zaisty'
   },
   'gog': {
-    url:'https://www.gog.com/u/zaistyraw0',
+    url:'https://www.gog.com/u/zaisty.',
     description:'My GOG profile'
   },
   'steam': {
