@@ -36,13 +36,13 @@ const REDIRECTS = {
     url:'https://steamcommunity.com/id/zaisty/',
     description:'My Steam profile'
   },
-  'winamp': {
-    url:'https://getwacup.com/',
-    description:'WACUP (WinAmp Community Update Project)'
-  },
   'sieczitnij': {
     url:'https://steamcommunity.com/groups/sieczitnij',
     description:'Grupa na Steam poświęcona grom Hack and Slash'
+  },
+  'pics': {
+    url:'https://gifyu.com/zaisty',
+    description:'Miscellaneous pictures'
   }
 };
 
