@@ -43,6 +43,10 @@ const REDIRECTS = {
   'pics': {
     url:'https://gifyu.com/zaisty',
     description:'Miscellaneous pictures'
+  },
+  'linux': {
+    url:'https://github.com/stars/zaisty/lists/niezb%C4%99dnik-linuxa',
+    description:'Essentials for linux'
   }
 };
 
