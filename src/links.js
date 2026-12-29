@@ -47,6 +47,10 @@ const REDIRECTS = {
   'linux': {
     url:'https://github.com/stars/zaisty/lists/niezb%C4%99dnik-linuxa',
     description:'Essentials for linux'
+  },
+  'moddb': {
+    url:'https://www.moddb.com/members/zaisty',
+    description:'My ModDB profile'
   }
 };
 
