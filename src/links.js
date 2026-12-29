@@ -1,17 +1,17 @@
 // Redirect links
 const REDIRECTS = {
-//  'trocheniczego': {
-//    url: 'https://trocheniczego.mm.am/',
-//    description: 'zaisty i trochę niczego, my personal website'
-//  },
+  'trocheniczego': {
+    url: 'https://trocheniczego.mm.am/',
+    description: 'zaisty i trochę niczego, my personal website'
+  },
   'radio': {
     url: 'https://bladerunner.on-air.fm/',
     description: 'Blade Runner Ambient Radio'
   },
-//  'archive': {
-//    url: 'https://archiwum.na.am/',
-//    description: 'Blade Runner Archive'
-//  },
+  'archive': {
+    url: 'https://archiwum.na.am/',
+    description: 'Blade Runner Archive'
+  },
   'diablo': {
     url: 'https://rentry.co/diablo1',
     description: 'Diablo 1 Links'
