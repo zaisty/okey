@@ -1,17 +1,17 @@
 // Redirect links
 const REDIRECTS = {
-  'trocheniczego': {
-    url: 'https://trocheniczego.mm.am/',
-    description: 'zaisty i trochę niczego, my personal website'
-  },
+//  'trocheniczego': {
+//    url: 'https://trocheniczego.mm.am/',
+//    description: 'zaisty i trochę niczego, my personal website'
+//  },
   'radio': {
     url: 'https://bladerunner.on-air.fm/',
     description: 'Blade Runner Ambient Radio'
   },
-  'archive': {
-    url: 'https://archiwum.na.am/',
-    description: 'Blade Runner Archive'
-  },
+//  'archive': {
+//    url: 'https://archiwum.na.am/',
+//    description: 'Blade Runner Archive'
+//  },
   'diablo': {
     url: 'https://rentry.co/diablo1',
     description: 'Diablo 1 Links'
@@ -29,7 +29,7 @@ const REDIRECTS = {
     description: 'Radios from the 4 corners of the globe – recommended by zaisty'
   },
   'gog': {
-    url:'https://www.gog.com/u/zaisty.',
+    url:'https://www.gog.com/u/zaisty./',
     description:'My GOG profile'
   },
   'steam': {
@@ -37,11 +37,11 @@ const REDIRECTS = {
     description:'My Steam profile'
   },
   'sieczitnij': {
-    url:'https://steamcommunity.com/groups/sieczitnij',
+    url:'https://steamcommunity.com/groups/sieczitnij/',
     description:'Grupa na Steam poświęcona grom Hack and Slash'
   },
   'pics': {
-    url:'https://gifyu.com/zaisty',
+    url:'https://gifyu.com/zaisty/',
     description:'Miscellaneous pictures'
   },
   'linux': {
@@ -49,7 +49,7 @@ const REDIRECTS = {
     description:'Essentials for linux'
   },
   'moddb': {
-    url:'https://www.moddb.com/members/zaisty',
+    url:'https://www.moddb.com/members/zaisty/',
     description:'My ModDB profile'
   }
 };
