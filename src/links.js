@@ -54,7 +54,7 @@ const REDIRECTS = {
   },
   'retro': {
     url:'https://retroachievements.org/user/zaisty/',
-    description:'My Retroachievements'
+    description:'My RetroAchievements'
   }
 };
 
