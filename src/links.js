@@ -51,11 +51,15 @@ const REDIRECTS = {
   'moddb': {
     url:'https://www.moddb.com/members/zaisty/',
     description:'My ModDB profile'
+  },
+  'retro': {
+    url:'https://retroachievements.org/user/zaisty/',
+    description:'My Retroachievements'
   }
 };
 
 // Template:
-//,
+//
 //  'shortlink': {
 //    url:'',
 //    description:''
