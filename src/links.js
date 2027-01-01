@@ -55,6 +55,10 @@ const REDIRECTS = {
   'retro': {
     url:'https://retroachievements.org/user/zaisty/',
     description:'My RetroAchievements'
+  },
+  'together': {
+    url:'https://opentogethertube.com/room/conamwduszygra',
+    description:'❤️‍🩹'
   }
 };
 
