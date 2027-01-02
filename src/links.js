@@ -13,15 +13,11 @@ const REDIRECTS = {
     description: 'Blade Runner Archive'
   },
   'diablo': {
-    url: 'https://rentry.co/diablo1',
+    url: 'https://rentry.co/diablo1/',
     description: 'Diablo 1 Links'
   },
-  'storage': {
-    url: 'https://catbox.moe/',
-    description: 'Permanent online storage up to 200MB'
-  },
   'games': {
-    url: 'https://github.com/stars/zaisty/lists/powr%C3%B3t-do-gier',
+    url: 'https://github.com/stars/zaisty/lists/powr%C3%B3t-do-gier/',
     description: 'List of curated open source games'
   },
   'radiolist': {
@@ -45,7 +41,7 @@ const REDIRECTS = {
     description:'Miscellaneous pictures'
   },
   'linux': {
-    url:'https://github.com/stars/zaisty/lists/niezb%C4%99dnik-linuxa',
+    url:'https://github.com/stars/zaisty/lists/niezb%C4%99dnik-linuxa/',
     description:'Essentials for linux'
   },
   'moddb': {
@@ -57,7 +53,7 @@ const REDIRECTS = {
     description:'My RetroAchievements'
   },
   'together': {
-    url:'https://opentogethertube.com/room/conamwduszygra',
+    url:'https://opentogethertube.com/room/conamwduszygra/',
     description:'❤️‍🩹'
   }
 };
